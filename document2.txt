@@ -1,0 +1,1 @@
+This document contains the requirments that needs to be configured for the project to work.
